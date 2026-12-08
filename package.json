@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "description": "Hail SMS adapter for Vercel Chat SDK",
   "type": "module",
-  "license": "AGPL-3.0-only",
+  "license": "MIT",
   "engines": {
     "node": ">=20"
   },

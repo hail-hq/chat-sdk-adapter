@@ -164,4 +164,4 @@ Refer to [release checklist](https://github.com/hail-hq/chat-sdk-adapter/blob/ma
 
 ## License and support
 
-AGPL-3.0-only, matching the Hail repository. Report adapter bugs in [adapter issues](https://github.com/hail-hq/chat-sdk-adapter/issues).
+MIT. Report adapter bugs in [adapter issues](https://github.com/hail-hq/chat-sdk-adapter/issues).
